@@ -12,3 +12,5 @@ For instance, the RCA isolated that severe 'Burr' formation was predominantly ca
 
 # Impact:
 By transitioning from intuitive guessing to statistical Pareto isolation and 4M1E correlation, this RCA framework provides actionable engineering countermeasures, directly closing the loop in the Quality Control lifecycle.
+
+<img width="950" height="452" alt="Screenshot 2026-06-05 051817" src="https://github.com/user-attachments/assets/3e531bf4-41bf-4ab7-be01-a1b499222e4a" />
